@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>律令国家の変容と密教の繁栄</title>
+    <!-- Tailwind CSS CDNを読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* フォント設定と基本スタイル */
+        body {
+            font-family: 'Inter', 'Noto Sans CJK JP', sans-serif;
+            background-color: #f7f7f7; /* 明るい背景 */
+        }
+        /* セクションタイトル用のカスタムスタイル (モノトーン化) */
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.75rem; /* text-2xl */
+            font-weight: 700; /* font-bold */
+            color: #171717; /* Neutral 900 */
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 4rem;
+            height: 4px;
+            background-color: #d4d4d4; /* Neutral 300 (Subtle underline) */
+            border-radius: 2px;
+        }
+        /* カードのホバーエフェクト */
+        .mikkyo-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        /* フローチャートの矢印スタイル (モノトーン化) */
+        .flow-arrow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0.5rem 0;
+        }
+        .flow-arrow svg {
+            color: #525252; /* Neutral 600 */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- ヘッダー (濃いグレー) -->
+    <header class="bg-neutral-900 shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-white tracking-wider">
+                王朝の光と影
+            </h1>
+            <nav>
+                <a href="#ritsuryo" class="text-neutral-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150 hidden sm:inline">律令国家</a>
+                <a href="#mikkyo" class="text-neutral-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150 hidden sm:inline">密教の興隆</a>
+                <a href="#kukai" class="text-neutral-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150 hidden sm:inline">空海と台密</a>
+                <a href="#kuji" class="text-neutral-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150 hidden sm:inline">コラム</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- メインコンテンツコンテナ -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+
+        <!-- 導入セクション (Hero) -->
+        <section class="mb-16 bg-white p-6 md:p-10 rounded-xl shadow-xl border-t-4 border-neutral-600">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-neutral-800 mb-4">
+                律令国家の変容と密教の時代 
+            </h2>
+            <p class="text-lg text-gray-600 border-l-4 border-neutral-400 pl-4 py-2 italic">
+                奈良時代に確立された律令体制は、平安時代に入ると徐々にその実効性を失い、新しい社会秩序が模索されました。この時代の精神的な支柱となったのが、神秘的な教えを持つ「密教」でした。
+            </p>
+        </section>
+
+        <!-- 1. 律令国家の崩壊 (Decline of Ritsuryō State) -->
+        <section id="ritsuryo" class="mb-16">
+            <h3 class="section-title">律令体制の機能不全と変容</h3>
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+                <p class="mb-6">
+                    律令制の根幹であった公地公民制と人頭税に基づく税制は、平安時代初期までに実態に合わなくなり、**地方の統治構造**と**土地制度**の二つの面で大きな変質を遂げました。
+                </p>
+
+                <!-- --- 1-A. 地方支配の変質と腐敗の構造 --- (モノトーン) -->
+                <div class="mb-8 p-6 bg-neutral-50 rounded-lg border border-neutral-200">
+                    <h4 class="text-xl font-bold text-neutral-700 mb-4 border-b pb-2">地方支配の変質と国司の腐敗</h4>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+                        
+                        <div class="p-3 bg-white rounded-lg border border-neutral-300">
+                            <h5 class="font-bold text-neutral-800 mb-1">国司（受領）の登場</h5>
+                            <p>国司は、地方行政の責任者。平安中期には任国に赴き徴税に専念する**受領（ずりょう）**へと変質しました。彼らは任期中の徴税ノルマ達成のため、強権的に農民から富を搾取しました。</p>
+                        </div>
+                        
+                        <div class="p-3 bg-white rounded-lg border border-neutral-300">
+                            <h5 class="font-bold text-neutral-800 mb-1">出挙（すいこ）と農民の窮乏</h5>
+                            <p>本来は種籾を貸し付ける制度でしたが、国司は高利の**出挙**を強制的な税収手段として利用。これにより農民は貧窮し、逃亡や私的な土地開墾（荘園化）が進みました。</p>
+                        </div>
+                        
+                        <div class="p-3 bg-white rounded-lg border border-neutral-300">
+                            <h5 class="font-bold text-neutral-800 mb-1">偽籍（ぎせき）</h5>
+                            <p>重い税や労役から逃れるため、農民が戸籍の年齢や身分を偽って登録する行為。これにより国家の徴税基盤である戸籍制度が崩壊し、律令体制の根幹を揺るがしました。</p>
+                        </div>
+                        
+                        <div class="p-3 bg-white rounded-lg border border-neutral-300">
+                            <h5 class="font-bold text-neutral-800 mb-1">解由状（げゆじょう）と勘解由使（かげゆし）</h5>
+                            <p>国司の交代時に、前任者が後任者へ事務を引き継いだ証明文書が**解由状**。その審査のため、一時期**勘解由使**が設置されましたが、国司の不正を完全に防ぐことはできませんでした。</p>
+                        </div>
+
+                        <div class="p-3 bg-white rounded-lg border border-neutral-300">
+                            <h5 class="font-bold text-neutral-800 mb-1">新しい土地経営</h5>
+                            <p>班田収授法の維持が不可能になり、公的な直営地として**公営田**（大宰府管轄）、中央官庁直営の**宮田**、天皇命令で管理される**勅使田**などが試みられました。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 図：国司による徴税構造のフロー (モノトーン) -->
+                <div class="mt-8 pt-6 border-t border-gray-200 mb-8">
+                    <h4 class="text-xl font-bold text-neutral-800 mb-4 text-center">図：律令体制末期の地方徴税構造（腐敗のサイクル）</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-5 items-center text-center">
+                        
+                        <!-- 1. 国司（受領） -->
+                        <div class="p-3 bg-neutral-200 rounded-lg shadow-md col-span-1 sm:col-span-2 mx-auto sm:mx-0 w-full max-w-xs">
+                            <p class="font-bold text-neutral-700">国司（受領）</p>
+                            <p class="text-xs">徴税ノルマと私腹肥やしを追求</p>
+                        </div>
+
+                        <!-- Arrow 1 (国司から農民へ) -->
+                        <div class="flow-arrow col-span-1 sm:col-span-1">
+                            <svg class="w-6 h-6 sm:rotate-90" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v5.586l-1.293-1.293a1 1 0 00-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 12.586V7z" clip-rule="evenodd"></path></svg>
+                        </div>
+
+                        <!-- 2. 出挙の強制 -->
+                        <div class="p-3 bg-neutral-100 rounded-lg shadow-md col-span-1 sm:col-span-2 mx-auto sm:mx-0 w-full max-w-xs">
+                            <p class="font-bold text-neutral-700">出挙の強制 (高利貸し)</p>
+                            <p class="text-xs">農民から高利で米を回収</p>
+                        </div>
+
+                        <!-- Arrow 2 (農民の窮乏) - 縦向き -->
+                        <div class="flow-arrow sm:hidden">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v5.586l-1.293-1.293a1 1 0 00-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 12.586V7z" clip-rule="evenodd"></path></svg>
+                        </div>
+
+                        <!-- 3. 農民の抵抗と中央の対応 -->
+                        <div class="col-span-1 sm:col-span-5 flex justify-center mt-4 sm:mt-0">
+                            <div class="grid grid-cols-2 md:grid-cols-2 gap-4 w-full max-w-5xl">
+                                
+                                <div class="p-3 bg-neutral-100 rounded-lg shadow-md text-xs">
+                                    <p class="font-bold text-neutral-700">農民の抵抗 (偽籍/逃亡)</p>
+                                    <p>戸籍を偽り、重税から逃れる</p>
+                                </div>
+                                
+                                <div class="p-3 bg-neutral-200 rounded-lg shadow-md text-xs">
+                                    <p class="font-bold text-neutral-700">新しい土地経営 (公営田/宮田/勅使田)</p>
+                                    <p>公地公民制の放棄と直営地の模索</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- --- 1-B. 法律の補完と三大格式・検非違使 --- (モノトーン) -->
+                <div class="mt-8 p-6 bg-neutral-50 rounded-lg border border-neutral-200">
+                    <h4 class="text-xl font-bold text-neutral-700 mb-4 border-b pb-2">律令法の補完と新しい制度</h4>
+                    <p class="mb-4 text-sm">
+                        社会の変化に伴い、奈良・平安時代の初期には、硬直化した律令を修正・補完するための法規が次々と発布されました。
+                    </p>
+
+                    <div class="grid md:grid-cols-3 gap-4 mb-6 text-sm">
+                        <!-- 格 (Kaku) -->
+                        <div class="p-3 bg-white rounded-lg shadow-inner border-l-4 border-neutral-500">
+                            <h5 class="font-bold text-neutral-800 mb-1">格（きゃく）：律令の修正・追加</h5>
+                            <p>太政官符や詔（みことのり）のうち、律令の条文を修正したり、新たに追加したりする法規を集成したもの。**「改正法」**としての役割を持ちました。</p>
+                        </div>
+                        <!-- 式 (Shiki) -->
+                        <div class="p-3 bg-white rounded-lg shadow-inner border-l-4 border-neutral-500">
+                            <h5 class="font-bold text-neutral-800 mb-1">式（しき）：律令の施行細則</h5>
+                            <p>律令や格に定められた規定を、具体的にどのように実施するかを示す、行政官庁の細則や手続きを集成したもの。**「実施要領」**としての役割を持ちました。</p>
+                        </div>
+                        <!-- 検非違使 (Kebiishi) -->
+                        <div class="p-3 bg-white rounded-lg shadow-inner border-l-4 border-neutral-500">
+                            <h5 class="font-bold text-neutral-800 mb-1">検非違使（けびいし）</h5>
+                            <p>律令制の役職ではなく、令外官（りょうげのかん）として設置された、都の警察・司法を担当する機関。治安悪化に対応するため、**裁判や逮捕の権限**を持ち、次第に強力な権力を持つようになりました。</p>
+                        </div>
+                    </div>
+                    
+                    <h5 class="text-lg font-bold text-neutral-800 mb-2">三大格式の編纂 </h5>
+                    <p class="mb-3 text-sm">
+                        律令、格、式の中で、特に重要なのが、この三つに集大成された「格式」です。
+                    </p>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full bg-white rounded-lg shadow">
+                            <thead class="bg-neutral-200">
+                                <tr>
+                                    <th class="py-2 px-3 text-left text-xs font-semibold text-neutral-800">名称</th>
+                                    <th class="py-2 px-3 text-left text-xs font-semibold text-neutral-800">編纂時期</th>
+                                    <th class="py-2 px-3 text-left text-xs font-semibold text-neutral-800">概要</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b hover:bg-neutral-50">
+                                    <td class="py-2 px-3 whitespace-nowrap font-bold text-sm">弘仁格式（こうにんきゃくしき）</td>
+                                    <td class="py-2 px-3 text-xs">820年頃</td>
+                                    <td class="py-2 px-3 text-xs">嵯峨天皇の時代に編纂された、最初の格式。</td>
+                                </tr>
+                                <tr class="border-b hover:bg-neutral-50">
+                                    <td class="py-2 px-3 whitespace-nowrap font-bold text-sm">貞観格式（じょうがんきゃくしき）</td>
+                                    <td class="py-2 px-3 text-xs">870年頃</td>
+                                    <td class="py-2 px-3 text-xs">清和天皇の時代、前格式の後の法規を補完。</td>
+                                </tr>
+                                <tr class="hover:bg-neutral-50">
+                                    <td class="py-2 px-3 whitespace-nowrap font-bold text-sm">延喜格式（えんぎきゃくしき）</td>
+                                    <td class="py-2 px-3 text-xs">927年頃</td>
+                                    <td class="py-2 px-3 text-xs">醍醐天皇の時代に編纂。三大格式の中で現存部分が最も多く、重要。</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 2. 密教の興隆 (Prosperity of Esoteric Buddhism) (モノトーン) -->
+        <section id="mikkyo" class="mb-16">
+            <h3 class="section-title">王朝文化と結びついた密教の興隆</h3>
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+                <p class="mb-6">
+                    律令国家の衰退が進む中、平安京の貴族社会で急速に広まったのが、呪術的な要素を持つ真言宗・天台宗の密教でした。特に、目に見える利益をもたらす<strong>加持祈祷</strong>は、権力者に強く支持されました。
+                </p>
+                <!-- 密教の特徴グリッド (モノトーン) -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="mikkyo-card p-4 bg-neutral-100 rounded-lg transition duration-300 border border-neutral-300">
+                        <h4 class="font-bold text-neutral-800 mb-2">【重要】加持祈祷の力</h4>
+                        <p class="text-sm">
+                            密教最大の魅力であり、貴族社会に不可欠だったのが<strong>加持祈祷</strong>です。これは、真言（マントラ）を唱え、印（手印）を結ぶ儀式を通じて、仏の力（加）を信者の身（持）に宿し、災いを払い、現世での利益（病気平癒、安産、国家安泰など）を実現しようとする行為です。
+                        </p>
+                    </div>
+                    <div class="mikkyo-card p-4 bg-neutral-100 rounded-lg transition duration-300 border border-neutral-300">
+                        <h4 class="font-bold text-neutral-800 mb-2">即身成仏の思想</h4>
+                        <p class="text-sm">厳しい修行を通じて、生きながらにして仏となる「即身成仏」という革新的な思想を説きました。これは従来の仏教にはなかった現世的な救済観でした。</p>
+                    </div>
+                    <div class="mikkyo-card p-4 bg-neutral-100 rounded-lg transition duration-300 border border-neutral-300">
+                        <h4 class="font-bold text-neutral-800 mb-2">神秘的な儀式と美術</h4>
+                        <p class="text-sm">曼荼羅（まんだら）と呼ばれる宇宙観を表す図像や、複雑で神秘的な儀式、色彩豊かな仏像などが、平安貴族の美意識や権威付けに利用されました。  </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 空海、最澄、そして台密の発展 (Kūkai, Saichō, Ennin, Enchin) (モノトーン) -->
+        <section id="kukai" class="mb-16">
+            <h3 class="section-title">密教の展開：空海、最澄、そして台密の発展</h3>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <!-- 空海（真言宗） -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-neutral-600">
+                    <h4 class="text-2xl font-bold text-neutral-800 mb-3">空海（真言宗）</h4>
+                    <p class="mb-3">
+                        遣唐使として唐に渡り、本格的な密教の教えを学び、真言宗を開きました。彼の教えを<strong>東密（とうみつ）</strong>と呼びます。
+                    </p>
+                    <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                        <li><span class="font-semibold text-gray-800">主要拠点:</span> 高野山金剛峯寺、東寺（教王護国寺）</li>
+                        <li><span class="font-semibold text-gray-800">特徴:</span> 曼荼羅や儀礼を重視し、密教が最も優れた教えであると説きました。</li>
+                    </ul>
+                </div>
+
+                <!-- 最澄（天台宗） -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-neutral-500">
+                    <h4 class="text-2xl font-bold text-neutral-800 mb-3">最澄（天台宗）</h4>
+                    <p class="mb-3">
+                        空海と同じく唐に渡り、法華経を中心とする天台宗を学びました。最澄は密教も取り入れましたが、その教義はまだ不完全でした。
+                    </p>
+                    <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                        <li><span class="font-semibold text-gray-800">主要拠点:</span> 比叡山延暦寺</li>
+                        <li><span class="font-semibold text-gray-800">特徴:</span> 法華円教を中心に、密教、禅、戒律を総合的に学ばせる方針でした。</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 円仁と円珍の解説ブロック (モノトーン) -->
+            <div class="bg-neutral-50 p-6 md:p-8 rounded-xl shadow-inner border border-neutral-300">
+                <h4 class="text-2xl font-bold text-neutral-700 mb-4 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-neutral-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                    天台密教（台密）の確立と二大巨星
+                </h4>
+                <p class="mb-4 text-gray-700">
+                    最澄が持ち帰った天台宗の密教は、その後の弟子たちの手によって真言宗の<strong>東密</strong>に対抗し得る教義体系へと発展し、<strong>台密（たいみつ）</strong>と呼ばれました。この発展の立役者が、<strong>円仁</strong>と<strong>円珍</strong>の二人です。
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 text-sm">
+                    <!-- 円仁 (山門派) -->
+                    <div class="p-4 bg-white rounded-lg border border-neutral-300">
+                        <h5 class="font-bold text-neutral-700 mb-1">円仁 (えんにん)</h5>
+                        <ul class="list-disc list-inside ml-4 space-y-1">
+                            <li><span class="font-semibold text-gray-800">功績:</span> 838年に唐へ渡り、五台山などで密教を学びました。帰国後、最澄の不十分だった密教を充実させ、延暦寺を密教の中心道場へと変貌させました。</li>
+                            <li><span class="font-semibold text-gray-800">系統:</span> <strong>山門派</strong>の祖（比叡山延暦寺の本拠地）。</li>
+                            <li><span class="font-semibold text-gray-800">特徴:</span> 唐での旅行記『入唐求法巡礼行記』は当時の唐の貴重な史料です。</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 円珍 (寺門派) -->
+                    <div class="p-4 bg-white rounded-lg border border-neutral-300">
+                        <h5 class="font-bold text-neutral-700 mb-1">円珍 (えんちん)</h5>
+                        <ul class="list-disc list-inside ml-4 space-y-1">
+                            <li><span class="font-semibold text-gray-800">功績:</span> 853年に唐へ渡り、体系的な密教の教えを持ち帰りました。円仁の教えと並んで台密の双璧をなす教義を確立し、天台宗の教勢拡大に貢献しました。</li>
+                            <li><span class="font-semibold text-gray-800">系統:</span> <strong>寺門派</strong>の祖（園城寺＝三井寺を拠点）。</li>
+                            <li><span class="font-semibold text-gray-800">関係:</span> 円仁の後の延暦寺座主でしたが、門弟の対立から分派し、天台宗内に山門派と寺門派の対立を生むことになりました。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        
+        <!-- 4. コラム：九字の印の解説 (モノトーン) -->
+        <section id="kuji" class="mb-16 mt-12">
+            <h3 class="section-title">コラム：密教の呪力、九字の印と真言</h3>
+            <div class="bg-neutral-900 text-white p-6 md:p-8 rounded-xl shadow-xl">
+                <p class="mb-4 text-neutral-300 italic border-b border-neutral-400 pb-3">
+                    密教や修験道の行者が用いる「印」は、仏の悟りや力を象徴し、精神を集中させ、魔を祓うための重要な手段でした。
+                </p>
+                
+                <h4 class="text-2xl font-bold text-neutral-100 mb-3">九字（くじ）の印：臨・兵・闘・者・皆・陣・烈・在・前</h4>
+                <p class="mb-4 text-sm">
+                    九字はもともと道教の思想に由来しますが、密教や修験道に取り入れられ、九つの印と真言（呪文）を組み合わせることで、強大な神通力や護身の力を得ると信じられました。
+                </p>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-neutral-800 rounded-lg shadow-inner">
+                        <thead class="bg-neutral-700">
+                            <tr>
+                                <th class="py-2 px-3 text-left text-sm font-medium text-neutral-100">字</th>
+                                <th class="py-2 px-3 text-left text-sm font-medium text-neutral-100">読み</th>
+                                <th class="py-2 px-3 text-left text-sm font-medium text-neutral-100">手印（印相）</th>
+                                <th class="py-2 px-3 text-left text-sm font-medium text-neutral-100">意味・象徴</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">臨</td>
+                                <td class="py-2 px-3">りん</td>
+                                <td class="py-2 px-3">独鈷印</td>
+                                <td class="py-2 px-3">病魔を退散させ、身心を保護する（仏の力に臨む）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">兵</td>
+                                <td class="py-2 px-3">ぴょう</td>
+                                <td class="py-2 px-3">大金剛輪印</td>
+                                <td class="py-2 px-3">心身の力を充実させ、困難に打ち勝つ（兵器の強靭さ）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">闘</td>
+                                <td class="py-2 px-3">とう</td>
+                                <td class="py-2 px-3">外獅子印</td>
+                                <td class="py-2 px-3">知恵を象徴し、煩悩を断ち切る（迷いとの闘い）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">者</td>
+                                <td class="py-2 px-3">しゃ</td>
+                                <td class="py-2 px-3">内獅子印</td>
+                                <td class="py-2 px-3">自在な神通力を表す（仏や行者の力）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">皆</td>
+                                <td class="py-2 px-3">かい</td>
+                                <td class="py-2 px-3">外縛印</td>
+                                <td class="py-2 px-3">悟りの知恵を完成させる（全てを掌握する）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">陣</td>
+                                <td class="py-2 px-3">じん</td>
+                                <td class="py-2 px-3">内縛印</td>
+                                <td class="py-2 px-3">あらゆる敵や障害からの防御陣（陣を敷く）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">烈</td>
+                                <td class="py-2 px-3">れつ</td>
+                                <td class="py-2 px-3">智拳印</td>
+                                <td class="py-2 px-3">光を放ち、悪魔を撃退する（強く激しい力）</td>
+                            </tr>
+                            <tr class="border-b border-neutral-700 hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">在</td>
+                                <td class="py-2 px-3">ざい</td>
+                                <td class="py-2 px-3">日輪印</td>
+                                <td class="py-2 px-3">全てを円満に実現させる（宇宙の真理が存在する）</td>
+                            </tr>
+                            <tr class="hover:bg-neutral-700">
+                                <td class="py-2 px-3 whitespace-nowrap font-bold">前</td>
+                                <td class="py-2 px-3">ぜん</td>
+                                <td class="py-2 px-3">隠形印</td>
+                                <td class="py-2 px-3">目標達成や敵の動きを封じる（目の前で効力が発揮される）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <p class="mt-4 text-xs text-neutral-300">
+                    ※これらの印相（手の組み方）は流派によって若干異なります。九字を切るという行為は、呪術的な力で自身の安全と成功を願う密教的・修験道的な実践の象徴です。
+                </p>
+                <!-- 補足情報：九字を切る動作のイメージ -->
+                <div class="mt-6 flex justify-center"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-neutral-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm">
+            &copy; 2024 日本史学習コンテンツ | 平安時代初期の変革
+        </div>
+    </footer>
+
+</body>
+</html>
+
